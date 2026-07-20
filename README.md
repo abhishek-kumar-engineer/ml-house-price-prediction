@@ -10,3 +10,6 @@ Kaggle House Prices - Advanced Regression Techniques
 
 ## Status
 🚧 In Progress - EDA phase
+
+## Run this in Jupyter
+jupyter notebook
