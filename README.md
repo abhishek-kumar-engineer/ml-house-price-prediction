@@ -20,3 +20,10 @@ jupyter notebook
 3. `SalePrice` right-skewed hai — log transformation zaroori hoga modeling ke liye
 4. `OverallQual` aur `GrLivArea` sabse strongly correlated hain SalePrice ke saath
 5. Neighborhood ka significant impact hai price pe
+
+## Feature Engineering Summary
+1. high missing column nhi the isliye drop nhi kiya
+2. SalePrice ko log-transform kiya skewness fix karne ke liye
+3. Categorical variables ko one-hot encoding se convert kiya
+4. 3 naye engineered features banaye: HouseAge, TotalSF, RemodAge
+5. Numerical features ko StandardScaler se scale kiya
